@@ -1,0 +1,363 @@
+{
+  "username": "jaisuryakunchala",
+  "name": "Jai Surya Kunchala",
+  "roles": [
+    "AI & NLP Enthusiast",
+    "Data Science Learner",
+    "Full-Stack Developer",
+    "Backend Developer"
+  ],
+  "location": "Hyderabad, India",
+  "college": "B.Tech CSE · Vignan Institute of Technology and Science · 2022–26",
+  "learning": "Learning LLMs, GenAI, Deep Learning & Machine Learning",
+  "status": "open to SWE, backend & ML roles",
+  "orbit": [
+    "python",
+    "openjdk",
+    "javascript",
+    "react",
+    "nodedotjs",
+    "fastapi",
+    "mysql",
+    "tensorflow"
+  ],
+  "chat": [
+    [
+      "hey! who are you?",
+      "I'm Jai Surya, a CSE grad from Hyderabad who loves AI and clean backends."
+    ],
+    [
+      "what are you into right now?",
+      "LLMs, GenAI, deep learning and core machine learning."
+    ],
+    [
+      "what have you built?",
+      "START-LINK, an NLP mental-health chatbot and secure FastAPI services."
+    ],
+    [
+      "do you test your code?",
+      "Always, with PyTest and Selenium. QA is part of the job."
+    ],
+    [
+      "how do I reach you?",
+      "Email or LinkedIn, links are at the bottom. Let's build!"
+    ]
+  ],
+  "stack": [
+    {
+      "title": "LANGUAGES & WEB",
+      "color": "#FF8A3D",
+      "items": [
+        [
+          "python",
+          "Python",
+          "#3776AB"
+        ],
+        [
+          "c",
+          "C",
+          "#A8B9CC"
+        ],
+        [
+          "openjdk",
+          "Java",
+          "#ED8B00"
+        ],
+        [
+          "javascript",
+          "JavaScript",
+          "#F7DF1E"
+        ],
+        [
+          "html5",
+          "HTML5",
+          "#E34F26"
+        ],
+        [
+          "css3",
+          "CSS3",
+          "#1572B6"
+        ],
+        [
+          "react",
+          "React",
+          "#61DAFB"
+        ],
+        [
+          "nodedotjs",
+          "Node.js",
+          "#5FA04E"
+        ],
+        [
+          "express",
+          "Express",
+          "#000000"
+        ],
+        [
+          "flask",
+          "Flask",
+          "#000000"
+        ],
+        [
+          "fastapi",
+          "FastAPI",
+          "#009688"
+        ],
+        [
+          "django",
+          "Django",
+          "#092E20"
+        ]
+      ]
+    },
+    {
+      "title": "DATA, ML & AI",
+      "color": "#FFD45C",
+      "items": [
+        [
+          "numpy",
+          "NumPy",
+          "#013243"
+        ],
+        [
+          "pandas",
+          "Pandas",
+          "#150458"
+        ],
+        [
+          "scikitlearn",
+          "scikit-learn",
+          "#F7931E"
+        ],
+        [
+          "tensorflow",
+          "TensorFlow",
+          "#FF6F00"
+        ],
+        [
+          "keras",
+          "Keras",
+          "#D00000"
+        ],
+        [
+          "pytorch",
+          "PyTorch",
+          "#EE4C2C"
+        ],
+        [
+          "jupyter",
+          "Jupyter",
+          "#F37626"
+        ],
+        [
+          "matplotlib",
+          "Matplotlib",
+          "#11557C"
+        ],
+        [
+          "seaborn",
+          "Seaborn",
+          "#4C72B0"
+        ],
+        [
+          "nltk",
+          "NLTK",
+          "#2E6E3E"
+        ],
+        [
+          "huggingface",
+          "Hugging Face",
+          "#FFD21E"
+        ],
+        [
+          "langchain",
+          "LangChain",
+          "#1C3C3C"
+        ]
+      ]
+    },
+    {
+      "title": "DATABASES, DEVOPS & TESTING",
+      "color": "#8FD694",
+      "items": [
+        [
+          "mysql",
+          "MySQL",
+          "#4479A1"
+        ],
+        [
+          "mongodb",
+          "MongoDB",
+          "#47A248"
+        ],
+        [
+          "redis",
+          "Redis",
+          "#FF4438"
+        ],
+        [
+          "sqlite",
+          "SQLite",
+          "#003B57"
+        ],
+        [
+          "sqlalchemy",
+          "SQLAlchemy",
+          "#D71F00"
+        ],
+        [
+          "git",
+          "Git",
+          "#F05032"
+        ],
+        [
+          "github",
+          "GitHub",
+          "#181717"
+        ],
+        [
+          "docker",
+          "Docker",
+          "#2496ED"
+        ],
+        [
+          "linux",
+          "Linux",
+          "#FCC624"
+        ],
+        [
+          "selenium",
+          "Selenium",
+          "#43B02A"
+        ],
+        [
+          "pytest",
+          "PyTest",
+          "#0A9EDC"
+        ],
+        [
+          "tableau",
+          "Tableau",
+          "#E97627"
+        ]
+      ]
+    }
+  ],
+  "leetcode": {
+    "username": "bD9k1t6EFG",
+    "sample": {
+      "solved": 214,
+      "total": 3380,
+      "easy": [
+        112,
+        860
+      ],
+      "medium": [
+        88,
+        1790
+      ],
+      "hard": [
+        14,
+        730
+      ],
+      "rating": 1540,
+      "ranking": 412000
+    }
+  },
+  "projects": [
+    {
+      "title": "START-LINK",
+      "repo": "webproject2",
+      "desc": "Flask + MySQL platform connecting startups with investors and companies looking for collaboration.",
+      "lang": [
+        "Python",
+        "#3776AB"
+      ],
+      "tech": [
+        "flask",
+        "mysql",
+        "html5",
+        "css3"
+      ],
+      "color": "#FF8A3D"
+    },
+    {
+      "title": "Secure Auth API",
+      "repo": "PRODIGY_BACK_END_WD_03",
+      "desc": "FastAPI auth service with JWT, bcrypt and role-based access (Admin, User, Owner) on MySQL.",
+      "lang": [
+        "Python",
+        "#3776AB"
+      ],
+      "tech": [
+        "fastapi",
+        "jsonwebtokens",
+        "mysql",
+        "sqlalchemy"
+      ],
+      "color": "#FF9EB1"
+    },
+    {
+      "title": "Redis-Cached User API",
+      "repo": "PRODIGY_BACK_END_WD_04",
+      "desc": "Cache-aside reads with 60s expiry and automatic invalidation on writes, over FastAPI and SQLAlchemy.",
+      "lang": [
+        "Python",
+        "#3776AB"
+      ],
+      "tech": [
+        "fastapi",
+        "redis",
+        "sqlalchemy"
+      ],
+      "color": "#8FD694"
+    },
+    {
+      "title": "URL Shortener API",
+      "repo": "22891A05G1",
+      "desc": "Node.js + Express REST API with custom aliases, duplicate checks and redirects, plus a web frontend.",
+      "lang": [
+        "JavaScript",
+        "#F1E05A"
+      ],
+      "tech": [
+        "nodedotjs",
+        "express",
+        "javascript"
+      ],
+      "color": "#FFD45C"
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "hex": "#EA4335",
+      "url": "mailto:suryakunchala0505@gmail.com"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "hex": "#0A66C2",
+      "url": "https://www.linkedin.com/in/kunchala-jai-surya-5760a3282/"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "hex": "#F3EEE6",
+      "url": "https://github.com/jaisuryakunchala"
+    },
+    {
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "hex": "#FFA116",
+      "url": "https://leetcode.com/u/bD9k1t6EFG/"
+    },
+    {
+      "label": "Resume",
+      "icon": "readdotcv",
+      "hex": "#FF8A3D",
+      "url": "profile/Jai_Surya_Kunchala_Resume.pdf"
+    }
+  ]
+}
